@@ -30,7 +30,7 @@ T = {
       ("الكاميرات بحذر","نصمم كل شي على إن تسجيلات بيتك ما يشوفها غيرك.")],
   wl_h="تبي يكون بيتك من أوائل البيوت؟", wl_p="نشتغل عليه الحين، ونبدأ بعدد محدود من البيوت في جدة. تواصل معنا ونرجع لك أول ما نجهز.",
   wl_btn="تواصل معنا", contact="https://nabix.sa/ar/#contact",
-  ft='من <a href="https://nabix.sa/ar/">نابيكس</a> · مؤسسة نابيكس لتقنية المعلومات، جدة'),
+  ft='من <a href="https://nabix.sa/ar/">نابيكس</a> · شركة نابيكس لتقنية المعلومات القابضة، جدة'),
 "en": dict(lang="en", dir="ltr", title="Bix Living | A home that gets you", desc="Bix Living by Nabix: a smart home that understands Saudi Arabic, runs by voice, and learns your routine. Starting with a limited number of homes in Jeddah.",
   other="/", other_label="عربي", nav=["How it works","Scenes","Privacy"], cta="Reserve your spot",
   badge="In development · Jeddah", h1="A home that gets you,<br>and acts before you ask.", lead="Smart devices connected to an assistant that understands your Saudi dialect. Say a word and the home responds. Over time it learns your routine and gets the home ready before you arrive.",
@@ -62,5 +62,5 @@ T = {
       ("Cameras, carefully","We design everything so your home's recordings are seen by you alone.")],
   wl_h="Want your home to be one of the first?", wl_p="We're building it now, starting with a limited number of homes in Jeddah. Get in touch and we'll reach out as soon as we're ready.",
   wl_btn="Get in touch", contact="https://nabix.sa/#contact",
-  ft='By <a href="https://nabix.sa/">Nabix</a> · Nabix Establishment for Information Technology, Jeddah'),
+  ft='By <a href="https://nabix.sa/">Nabix</a> · Nabix Information Technology Holding Company, Jeddah'),
 }
